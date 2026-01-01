@@ -1,0 +1,61 @@
+日志将保存到: output/search_image_20260101_165806.txt
+================================================================================
+
+=== 搜索图像 ===
+开始时间: 2026-01-01 16:58:06
+查询: 动物
+返回前 5 个结果
+
+加载图像嵌入模型: openai/clip-vit-large-patch14 (设备: cuda)
+图像嵌入模型加载完成
+
+🔍 数据库状态检查:
+   数据库中图像总数: 594
+   已索引的图像文件（前10个）:
+     1. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/35049.jpg
+     2. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04451.png
+     3. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/46904.png
+     4. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/46939.png
+     5. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/49251.png
+     6. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/103029.jpg
+     7. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/388067.jpg
+     8. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/01081.png
+     9. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/07845.png
+     10. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/33044.jpg
+     ... 还有 584 个文件
+
+📝 生成查询向量:
+   查询文本: "动物"
+   查询向量维度: 768
+   查询向量前5个值: [-0.004817707929760218, -0.030733849853277206, 0.021316345781087875, -0.014694674871861935, 0.006661468651145697]
+
+🔎 执行向量搜索:
+   搜索参数: top_k=5
+   数据库集合中的图像数量: 594
+   执行向量相似度搜索...
+   查询返回的原始结果:
+     IDs数量: 5
+     是否有距离信息: True
+     结果 1: /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/246009.jpg, 距离: 1.606953740119934
+     结果 2: data/images/246009.jpg, 距离: 1.606953740119934
+     结果 3: /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/334025.jpg, 距离: 1.6251730918884277
+   搜索结果数量: 5
+   找到 5 个相关图像
+搜索结果:
+
+1. 文件: /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/246009.jpg
+   相似度: -0.6070
+
+2. 文件: data/images/246009.jpg
+   相似度: -0.6070
+
+3. 文件: /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/334025.jpg
+   相似度: -0.6252
+
+4. 文件: data/images/334025.jpg
+   相似度: -0.6252
+
+5. 文件: data/images/279005.jpg
+   相似度: -0.6310
+
+结束时间: 2026-01-01 16:58:13

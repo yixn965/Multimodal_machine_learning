@@ -1,0 +1,879 @@
+日志将保存到: output/add_paper_20260101_165116.txt
+================================================================================
+
+=== 批量整理论文 ===
+目录: data/pending_papers
+主题: ['quantization', 'slam', '3d_Gaussian', '3d_reconstruction']
+
+加载文本嵌入模型: sentence-transformers/all-MiniLM-L6-v2 (设备: cuda)
+文本嵌入模型加载完成
+找到 96 个PDF文件，开始批量处理...
+
+处理文件: data/pending_papers/GOBO.pdf
+正在提取PDF文本: data/pending_papers/GOBO.pdf
+文本已分为 181 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1488)
+  其他主题相似度: slam(0.056), 3d_Gaussian(0.014), 3d_reconstruction(0.016)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/VS-QUANT.pdf
+正在提取PDF文本: data/pending_papers/VS-QUANT.pdf
+文本已分为 123 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4236)
+  其他主题相似度: slam(0.000), 3d_Gaussian(0.083), 3d_reconstruction(0.148)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/llamagen.pdf
+正在提取PDF文本: data/pending_papers/llamagen.pdf
+文本已分为 151 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1805)
+  其他主题相似度: quantization(0.167), slam(0.041), 3d_Gaussian(0.068)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MASt3R-SLAM.pdf
+正在提取PDF文本: data/pending_papers/MASt3R-SLAM.pdf
+文本已分为 138 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.4355)
+  其他主题相似度: quantization(0.070), 3d_Gaussian(0.266), 3d_reconstruction(0.423)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/VGGT.pdf
+正在提取PDF文本: data/pending_papers/VGGT.pdf
+文本已分为 204 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5691)
+  其他主题相似度: quantization(0.158), slam(0.180), 3d_Gaussian(0.371)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DUSt3R.pdf
+正在提取PDF文本: data/pending_papers/DUSt3R.pdf
+文本已分为 214 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5191)
+  其他主题相似度: quantization(0.061), slam(0.205), 3d_Gaussian(0.379)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Control4D.pdf
+正在提取PDF文本: data/pending_papers/Control4D.pdf
+文本已分为 138 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1928)
+  其他主题相似度: quantization(0.050), slam(0.095), 3d_Gaussian(0.080)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/3D Geometry-aware Deformable Gaussian Splatting for Dynamic View Synthesis.pdf
+正在提取PDF文本: data/pending_papers/3D Geometry-aware Deformable Gaussian Splatting for Dynamic View Synthesis.pdf
+文本已分为 139 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.5419)
+  其他主题相似度: quantization(0.178), slam(0.103), 3d_reconstruction(0.429)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GPTQ.pdf
+正在提取PDF文本: data/pending_papers/GPTQ.pdf
+文本已分为 124 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2929)
+  其他主题相似度: slam(0.053), 3d_Gaussian(0.110), 3d_reconstruction(0.174)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DYNAMIC DIFFUSION TRANSFORMER.pdf
+正在提取PDF文本: data/pending_papers/DYNAMIC DIFFUSION TRANSFORMER.pdf
+文本已分为 156 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1912)
+  其他主题相似度: slam(-0.066), 3d_Gaussian(0.046), 3d_reconstruction(0.106)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/LASER.pdf
+正在提取PDF文本: data/pending_papers/LASER.pdf
+文本已分为 136 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3084)
+  其他主题相似度: quantization(0.111), slam(0.258), 3d_Gaussian(0.146)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MAE.pdf
+正在提取PDF文本: data/pending_papers/MAE.pdf
+文本已分为 132 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2368)
+  其他主题相似度: slam(0.098), 3d_Gaussian(0.094), 3d_reconstruction(0.168)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Gaussian-Flow.pdf
+正在提取PDF文本: data/pending_papers/Gaussian-Flow.pdf
+文本已分为 95 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.4790)
+  其他主题相似度: quantization(0.117), slam(0.088), 3d_reconstruction(0.442)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/PTQD.pdf
+正在提取PDF文本: data/pending_papers/PTQD.pdf
+文本已分为 121 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3165)
+  其他主题相似度: slam(-0.019), 3d_Gaussian(0.050), 3d_reconstruction(0.130)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DuQuant.pdf
+正在提取PDF文本: data/pending_papers/DuQuant.pdf
+文本已分为 220 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3485)
+  其他主题相似度: slam(0.008), 3d_Gaussian(0.198), 3d_reconstruction(0.195)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/M-ANT.pdf
+正在提取PDF文本: data/pending_papers/M-ANT.pdf
+文本已分为 212 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4098)
+  其他主题相似度: slam(0.024), 3d_Gaussian(0.027), 3d_reconstruction(-0.002)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Easi3R.pdf
+正在提取PDF文本: data/pending_papers/Easi3R.pdf
+文本已分为 116 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4474)
+  其他主题相似度: quantization(0.143), slam(0.199), 3d_Gaussian(0.230)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DreamBooth.pdf
+正在提取PDF文本: data/pending_papers/DreamBooth.pdf
+文本已分为 158 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1748)
+  其他主题相似度: quantization(0.107), slam(0.086), 3d_Gaussian(0.071)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/InstructPix2Pix.pdf
+正在提取PDF文本: data/pending_papers/InstructPix2Pix.pdf
+文本已分为 117 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.2305)
+  其他主题相似度: quantization(0.133), slam(0.091), 3d_Gaussian(0.103)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/LUT-GEMM.pdf
+正在提取PDF文本: data/pending_papers/LUT-GEMM.pdf
+文本已分为 140 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4235)
+  其他主题相似度: slam(0.048), 3d_Gaussian(0.116), 3d_reconstruction(0.044)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/OliVe.pdf
+正在提取PDF文本: data/pending_papers/OliVe.pdf
+文本已分为 193 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1822)
+  其他主题相似度: slam(0.009), 3d_Gaussian(0.032), 3d_reconstruction(0.002)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/HiMoR.pdf
+正在提取PDF文本: data/pending_papers/HiMoR.pdf
+文本已分为 132 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5297)
+  其他主题相似度: quantization(0.241), slam(0.152), 3d_Gaussian(0.482)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GS-LRM.pdf
+正在提取PDF文本: data/pending_papers/GS-LRM.pdf
+文本已分为 125 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4259)
+  其他主题相似度: quantization(0.194), slam(0.083), 3d_Gaussian(0.420)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/REAL-TIME PHOTOREALISTIC DYNAMIC SCENE REPRESENTATION AND RENDERING WITH 4D GAUSSIAN SPLATTING.pdf
+正在提取PDF文本: data/pending_papers/REAL-TIME PHOTOREALISTIC DYNAMIC SCENE REPRESENTATION AND RENDERING WITH 4D GAUSSIAN SPLATTING.pdf
+文本已分为 107 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4540)
+  其他主题相似度: quantization(0.102), slam(0.111), 3d_Gaussian(0.389)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Fast3R.pdf
+正在提取PDF文本: data/pending_papers/Fast3R.pdf
+文本已分为 133 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.6100)
+  其他主题相似度: quantization(0.044), slam(0.263), 3d_Gaussian(0.348)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/CoGS.pdf
+正在提取PDF文本: data/pending_papers/CoGS.pdf
+文本已分为 98 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4213)
+  其他主题相似度: quantization(0.183), slam(0.169), 3d_Gaussian(0.421)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GQSA.pdf
+正在提取PDF文本: data/pending_papers/GQSA.pdf
+文本已分为 101 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2958)
+  其他主题相似度: slam(0.013), 3d_Gaussian(0.019), 3d_reconstruction(0.084)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Test3R.pdf
+正在提取PDF文本: data/pending_papers/Test3R.pdf
+文本已分为 112 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4841)
+  其他主题相似度: quantization(0.113), slam(0.189), 3d_Gaussian(0.302)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Monocular Dynamic View Synthesis.pdf
+正在提取PDF文本: data/pending_papers/Monocular Dynamic View Synthesis.pdf
+文本已分为 194 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3581)
+  其他主题相似度: quantization(0.193), slam(0.202), 3d_Gaussian(0.187)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/VGGT-SLAM.pdf
+正在提取PDF文本: data/pending_papers/VGGT-SLAM.pdf
+文本已分为 124 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.4980)
+  其他主题相似度: quantization(0.133), 3d_Gaussian(0.239), 3d_reconstruction(0.483)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Dynamic 3D Gaussians.pdf
+正在提取PDF文本: data/pending_papers/Dynamic 3D Gaussians.pdf
+文本已分为 115 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4680)
+  其他主题相似度: quantization(0.052), slam(0.172), 3d_Gaussian(0.412)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Adaptive Rounding.pdf
+正在提取PDF文本: data/pending_papers/Adaptive Rounding.pdf
+文本已分为 108 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3382)
+  其他主题相似度: slam(0.022), 3d_Gaussian(0.067), 3d_reconstruction(0.073)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Learning to (Learn at Test Time).pdf
+正在提取PDF文本: data/pending_papers/Learning to (Learn at Test Time).pdf
+文本已分为 200 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1638)
+  其他主题相似度: slam(0.096), 3d_Gaussian(0.112), 3d_reconstruction(0.103)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GigaSLAM.pdf
+正在提取PDF文本: data/pending_papers/GigaSLAM.pdf
+文本已分为 151 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.5171)
+  其他主题相似度: quantization(0.040), 3d_Gaussian(0.233), 3d_reconstruction(0.326)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Wan2.1.pdf
+正在提取PDF文本: data/pending_papers/Wan2.1.pdf
+文本已分为 375 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.2102)
+  其他主题相似度: quantization(0.163), slam(0.084), 3d_Gaussian(0.116)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/FastVGGT.pdf
+正在提取PDF文本: data/pending_papers/FastVGGT.pdf
+文本已分为 86 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.2495)
+  其他主题相似度: quantization(0.213), slam(0.164), 3d_Gaussian(0.154)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MoSca.pdf
+正在提取PDF文本: data/pending_papers/MoSca.pdf
+文本已分为 132 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4558)
+  其他主题相似度: quantization(0.153), slam(0.147), 3d_Gaussian(0.323)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DGQ_Distribution_Aware_Gr.pdf
+正在提取PDF文本: data/pending_papers/DGQ_Distribution_Aware_Gr.pdf
+文本已分为 141 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3923)
+  其他主题相似度: slam(-0.021), 3d_Gaussian(0.063), 3d_reconstruction(0.211)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Zero123.pdf
+正在提取PDF文本: data/pending_papers/Zero123.pdf
+文本已分为 112 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3484)
+  其他主题相似度: quantization(0.027), slam(0.103), 3d_Gaussian(0.243)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/LDM.pdf
+正在提取PDF文本: data/pending_papers/LDM.pdf
+文本已分为 219 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2990)
+  其他主题相似度: slam(0.026), 3d_Gaussian(0.134), 3d_reconstruction(0.286)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/LSG-SLAM.pdf
+正在提取PDF文本: data/pending_papers/LSG-SLAM.pdf
+文本已分为 92 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.4265)
+  其他主题相似度: quantization(0.102), 3d_Gaussian(0.305), 3d_reconstruction(0.373)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/4D Gaussian Splatting.pdf
+正在提取PDF文本: data/pending_papers/4D Gaussian Splatting.pdf
+文本已分为 188 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3668)
+  其他主题相似度: quantization(0.167), slam(0.163), 3d_Gaussian(0.314)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Mokey.pdf
+正在提取PDF文本: data/pending_papers/Mokey.pdf
+文本已分为 161 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2261)
+  其他主题相似度: slam(0.124), 3d_Gaussian(0.090), 3d_reconstruction(0.157)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Hunyuan3D-2.1.pdf
+正在提取PDF文本: data/pending_papers/Hunyuan3D-2.1.pdf
+文本已分为 86 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4620)
+  其他主题相似度: quantization(0.001), slam(0.078), 3d_Gaussian(0.375)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/cut3r.pdf
+正在提取PDF文本: data/pending_papers/cut3r.pdf
+文本已分为 167 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4337)
+  其他主题相似度: quantization(0.124), slam(0.183), 3d_Gaussian(0.329)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Stable video diffusion.pdf
+正在提取PDF文本: data/pending_papers/Stable video diffusion.pdf
+文本已分为 227 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1984)
+  其他主题相似度: quantization(0.160), slam(0.054), 3d_Gaussian(0.129)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Disentangled 4D Gaussian Splatting.pdf
+正在提取PDF文本: data/pending_papers/Disentangled 4D Gaussian Splatting.pdf
+文本已分为 93 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.3304)
+  其他主题相似度: quantization(0.230), slam(0.138), 3d_reconstruction(0.227)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/StreamVGGT.pdf
+正在提取PDF文本: data/pending_papers/StreamVGGT.pdf
+文本已分为 107 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3789)
+  其他主题相似度: quantization(0.113), slam(0.135), 3d_Gaussian(0.160)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DiT.pdf
+正在提取PDF文本: data/pending_papers/DiT.pdf
+文本已分为 123 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2436)
+  其他主题相似度: slam(0.007), 3d_Gaussian(0.100), 3d_reconstruction(0.200)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/RobustGS.pdf
+正在提取PDF文本: data/pending_papers/RobustGS.pdf
+文本已分为 149 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.5036)
+  其他主题相似度: quantization(0.192), slam(0.145), 3d_reconstruction(0.453)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/ZipAR.pdf
+正在提取PDF文本: data/pending_papers/ZipAR.pdf
+文本已分为 57 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3171)
+  其他主题相似度: quantization(0.161), slam(0.125), 3d_Gaussian(0.181)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/RPTQ.pdf
+正在提取PDF文本: data/pending_papers/RPTQ.pdf
+文本已分为 125 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2901)
+  其他主题相似度: slam(0.051), 3d_Gaussian(-0.011), 3d_reconstruction(0.027)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/WINT3R.pdf
+正在提取PDF文本: data/pending_papers/WINT3R.pdf
+文本已分为 97 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.2717)
+  其他主题相似度: quantization(0.080), slam(0.108), 3d_Gaussian(0.104)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/VGGT-Long.pdf
+正在提取PDF文本: data/pending_papers/VGGT-Long.pdf
+文本已分为 112 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.3357)
+  其他主题相似度: quantization(0.190), 3d_Gaussian(0.135), 3d_reconstruction(0.295)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Latency-aware Unified Dynamic Networks for.pdf
+正在提取PDF文本: data/pending_papers/Latency-aware Unified Dynamic Networks for.pdf
+文本已分为 191 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1876)
+  其他主题相似度: slam(0.045), 3d_Gaussian(0.036), 3d_reconstruction(0.132)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Pi3.pdf
+正在提取PDF文本: data/pending_papers/Pi3.pdf
+文本已分为 112 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3099)
+  其他主题相似度: quantization(0.131), slam(0.126), 3d_Gaussian(0.301)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/SfM on-the-fly.pdf
+正在提取PDF文本: data/pending_papers/SfM on-the-fly.pdf
+文本已分为 208 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4954)
+  其他主题相似度: quantization(0.118), slam(0.287), 3d_Gaussian(0.344)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/SLAM3R.pdf
+正在提取PDF文本: data/pending_papers/SLAM3R.pdf
+文本已分为 121 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4271)
+  其他主题相似度: quantization(0.057), slam(0.357), 3d_Gaussian(0.243)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Spann3R.pdf
+正在提取PDF文本: data/pending_papers/Spann3R.pdf
+文本已分为 128 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5648)
+  其他主题相似度: quantization(0.083), slam(0.157), 3d_Gaussian(0.240)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/TMPQ-DM.pdf
+正在提取PDF文本: data/pending_papers/TMPQ-DM.pdf
+文本已分为 111 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4058)
+  其他主题相似度: slam(-0.036), 3d_Gaussian(0.134), 3d_reconstruction(0.180)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DGQ.pdf
+正在提取PDF文本: data/pending_papers/DGQ.pdf
+文本已分为 129 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4046)
+  其他主题相似度: slam(-0.039), 3d_Gaussian(0.056), 3d_reconstruction(0.149)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GWQ.pdf
+正在提取PDF文本: data/pending_papers/GWQ.pdf
+文本已分为 88 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3938)
+  其他主题相似度: slam(-0.022), 3d_Gaussian(0.066), 3d_reconstruction(0.025)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Point3R.pdf
+正在提取PDF文本: data/pending_papers/Point3R.pdf
+文本已分为 115 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5681)
+  其他主题相似度: quantization(0.071), slam(0.181), 3d_Gaussian(0.320)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/ZeroQuant.pdf
+正在提取PDF文本: data/pending_papers/ZeroQuant.pdf
+文本已分为 185 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4923)
+  其他主题相似度: slam(-0.010), 3d_Gaussian(0.063), 3d_reconstruction(0.060)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Animatediff.pdf
+正在提取PDF文本: data/pending_papers/Animatediff.pdf
+文本已分为 113 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.1913)
+  其他主题相似度: quantization(0.106), 3d_Gaussian(0.127), 3d_reconstruction(0.136)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/TALO.pdf
+正在提取PDF文本: data/pending_papers/TALO.pdf
+文本已分为 121 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4442)
+  其他主题相似度: quantization(0.143), slam(0.303), 3d_Gaussian(0.209)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Deformable 3d gaussians for high-fidelity monocular dynamic scene reconstruction.pdf
+正在提取PDF文本: data/pending_papers/Deformable 3d gaussians for high-fidelity monocular dynamic scene reconstruction.pdf
+文本已分为 127 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5349)
+  其他主题相似度: quantization(0.126), slam(0.109), 3d_Gaussian(0.478)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/ADP-DM.pdf
+正在提取PDF文本: data/pending_papers/ADP-DM.pdf
+文本已分为 106 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3117)
+  其他主题相似度: slam(-0.061), 3d_Gaussian(0.087), 3d_reconstruction(0.157)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MAR.pdf
+正在提取PDF文本: data/pending_papers/MAR.pdf
+文本已分为 121 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2931)
+  其他主题相似度: slam(-0.004), 3d_Gaussian(0.117), 3d_reconstruction(0.175)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DeepSeek-OCR.pdf
+正在提取PDF文本: data/pending_papers/DeepSeek-OCR.pdf
+文本已分为 117 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1877)
+  其他主题相似度: slam(0.017), 3d_Gaussian(0.088), 3d_reconstruction(0.186)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/DGQ _ OpenReview.pdf
+正在提取PDF文本: data/pending_papers/DGQ _ OpenReview.pdf
+文本已分为 145 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3759)
+  其他主题相似度: slam(0.039), 3d_Gaussian(0.062), 3d_reconstruction(0.195)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/SC-GS.pdf
+正在提取PDF文本: data/pending_papers/SC-GS.pdf
+文本已分为 103 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.2641)
+  其他主题相似度: quantization(0.128), slam(0.136), 3d_reconstruction(0.261)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Spacetime Gaussian Feature Splatting for Real-Time Dynamic View Synthesis.pdf
+正在提取PDF文本: data/pending_papers/Spacetime Gaussian Feature Splatting for Real-Time Dynamic View Synthesis.pdf
+文本已分为 174 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.3656)
+  其他主题相似度: quantization(0.153), slam(0.210), 3d_reconstruction(0.330)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Hunyuan3D-2.pdf
+正在提取PDF文本: data/pending_papers/Hunyuan3D-2.pdf
+文本已分为 180 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3757)
+  其他主题相似度: quantization(0.053), slam(0.045), 3d_Gaussian(0.246)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/HUMAN3R.pdf
+正在提取PDF文本: data/pending_papers/HUMAN3R.pdf
+文本已分为 168 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4177)
+  其他主题相似度: quantization(0.165), slam(0.190), 3d_Gaussian(0.192)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Trellis.pdf
+正在提取PDF文本: data/pending_papers/Trellis.pdf
+文本已分为 207 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4426)
+  其他主题相似度: quantization(0.056), slam(0.157), 3d_Gaussian(0.344)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/TTT3R.pdf
+正在提取PDF文本: data/pending_papers/TTT3R.pdf
+文本已分为 133 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3967)
+  其他主题相似度: quantization(0.125), slam(0.061), 3d_Gaussian(0.232)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Cogvideox.pdf
+正在提取PDF文本: data/pending_papers/Cogvideox.pdf
+文本已分为 142 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1591)
+  其他主题相似度: quantization(0.131), slam(0.081), 3d_Gaussian(0.081)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Autoregressive Models in Vision.pdf
+正在提取PDF文本: data/pending_papers/Autoregressive Models in Vision.pdf
+文本已分为 424 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.1983)
+  其他主题相似度: slam(0.130), 3d_Gaussian(0.114), 3d_reconstruction(0.182)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/ControlNet.pdf
+正在提取PDF文本: data/pending_papers/ControlNet.pdf
+文本已分为 116 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.1783)
+  其他主题相似度: quantization(0.130), slam(0.094), 3d_Gaussian(0.065)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GDRQ.pdf
+正在提取PDF文本: data/pending_papers/GDRQ.pdf
+文本已分为 91 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4825)
+  其他主题相似度: slam(-0.024), 3d_Gaussian(0.102), 3d_reconstruction(0.065)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/PTQ4DM.pdf
+正在提取PDF文本: data/pending_papers/PTQ4DM.pdf
+文本已分为 99 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4069)
+  其他主题相似度: slam(0.008), 3d_Gaussian(0.135), 3d_reconstruction(0.181)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MASt3R-Fusion.pdf
+正在提取PDF文本: data/pending_papers/MASt3R-Fusion.pdf
+文本已分为 157 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.3642)
+  其他主题相似度: quantization(0.098), slam(0.347), 3d_Gaussian(0.265)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Neural Parametric Gaussians for Monocular Non-Rigid Object Reconstruction.pdf
+正在提取PDF文本: data/pending_papers/Neural Parametric Gaussians for Monocular Non-Rigid Object Reconstruction.pdf
+文本已分为 145 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.5271)
+  其他主题相似度: quantization(0.101), slam(0.171), 3d_Gaussian(0.359)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.pdf
+正在提取PDF文本: data/pending_papers/4D Gaussian Splatting for Real-Time Dynamic Scene Rendering.pdf
+文本已分为 125 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.3499)
+  其他主题相似度: quantization(0.180), slam(0.090), 3d_reconstruction(0.250)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/3DGStream.pdf
+正在提取PDF文本: data/pending_papers/3DGStream.pdf
+文本已分为 137 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_Gaussian (0.4449)
+  其他主题相似度: quantization(0.101), slam(0.137), 3d_reconstruction(0.404)
+论文已分类到主题: 3d_Gaussian (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Moon_Instance-Aware_Group_Quantization_for_Vision_Transformers_CVPR_2024_paper.pdf
+正在提取PDF文本: data/pending_papers/Moon_Instance-Aware_Group_Quantization_for_Vision_Transformers_CVPR_2024_paper.pdf
+文本已分为 101 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4456)
+  其他主题相似度: slam(0.066), 3d_Gaussian(0.074), 3d_reconstruction(0.217)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/OMNIQUANT.pdf
+正在提取PDF文本: data/pending_papers/OMNIQUANT.pdf
+文本已分为 183 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.2993)
+  其他主题相似度: slam(-0.016), 3d_Gaussian(-0.027), 3d_reconstruction(0.023)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/MapAnything.pdf
+正在提取PDF文本: data/pending_papers/MapAnything.pdf
+文本已分为 146 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4790)
+  其他主题相似度: quantization(0.080), slam(0.267), 3d_Gaussian(0.231)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+处理文件: data/pending_papers/smothquant.pdf
+正在提取PDF文本: data/pending_papers/smothquant.pdf
+文本已分为 124 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.5157)
+  其他主题相似度: slam(0.004), 3d_Gaussian(0.087), 3d_reconstruction(0.025)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GRS-SLAM3R.pdf
+正在提取PDF文本: data/pending_papers/GRS-SLAM3R.pdf
+文本已分为 97 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.4949)
+  其他主题相似度: quantization(0.094), 3d_Gaussian(0.193), 3d_reconstruction(0.402)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/EC3R-SLAM.pdf
+正在提取PDF文本: data/pending_papers/EC3R-SLAM.pdf
+文本已分为 106 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: slam (0.4677)
+  其他主题相似度: quantization(0.105), 3d_Gaussian(0.252), 3d_reconstruction(0.412)
+论文已分类到主题: slam (从 4 个主题中选择)
+
+处理文件: data/pending_papers/Outlier Suppression+.pdf
+正在提取PDF文本: data/pending_papers/Outlier Suppression+.pdf
+文本已分为 154 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3974)
+  其他主题相似度: slam(0.033), 3d_Gaussian(0.061), 3d_reconstruction(0.051)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/GroupQ.pdf
+正在提取PDF文本: data/pending_papers/GroupQ.pdf
+文本已分为 133 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.4525)
+  其他主题相似度: slam(0.005), 3d_Gaussian(0.106), 3d_reconstruction(0.027)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/OWQ.pdf
+正在提取PDF文本: data/pending_papers/OWQ.pdf
+文本已分为 131 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: quantization (0.3453)
+  其他主题相似度: slam(0.032), 3d_Gaussian(0.087), 3d_reconstruction(-0.004)
+论文已分类到主题: quantization (从 4 个主题中选择)
+
+处理文件: data/pending_papers/X-field.pdf
+正在提取PDF文本: data/pending_papers/X-field.pdf
+文本已分为 100 个块
+正在生成文本嵌入向量...
+正在添加到向量数据库...
+  分类相似度: 3d_reconstruction (0.4394)
+  其他主题相似度: quantization(0.125), slam(0.014), 3d_Gaussian(0.329)
+论文已分类到主题: 3d_reconstruction (从 4 个主题中选择)
+
+=== 处理完成 ===
+总计: 96 个文件
+成功: 96 个
+失败: 0 个

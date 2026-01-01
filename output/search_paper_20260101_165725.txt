@@ -1,0 +1,38 @@
+日志将保存到: output/search_paper_20260101_165725.txt
+================================================================================
+
+=== 搜索论文 ===
+开始时间: 2026-01-01 16:57:25
+查询: test-time training
+返回前 5 个结果
+
+加载文本嵌入模型: sentence-transformers/all-MiniLM-L6-v2 (设备: cuda)
+文本嵌入模型加载完成
+
+🔍 数据库状态检查:
+   数据库中论文块总数: 13671
+   数据库中的论文文件（前5个）:
+     1. data/pending_papers/GOBO.pdf
+
+📝 生成查询向量:
+   查询文本: "test-time training"
+   查询向量维度: 384
+   查询向量前5个值: [-0.033405330032110214, 0.014457978308200836, -0.00160755414981395, 0.06767686456441879, 0.02181289717555046]
+
+🔎 执行向量搜索:
+   搜索参数: top_k=5
+   数据库集合中的论文块数量: 13671
+   执行向量相似度搜索...
+   查询返回的原始结果:
+     IDs数量: 5
+     是否有距离信息: True
+     结果 1: data/pending_papers/Test3R.pdf, 距离: 0.7529460191726685
+     结果 2: data/pending_papers/Test3R.pdf, 距离: 0.8039593696594238
+     结果 3: data/pending_papers/Learning to (Learn at Test Time).pdf, 距离: 0.832675039768219
+   搜索结果数量: 5
+   找到 5 个相关论文块
+相关文件列表:
+  1. data/pending_papers/Test3R.pdf
+  2. data/pending_papers/Learning to (Learn at Test Time).pdf
+
+结束时间: 2026-01-01 16:57:33

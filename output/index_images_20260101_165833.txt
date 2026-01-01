@@ -1,0 +1,380 @@
+日志将保存到: output/index_images_20260101_165833.txt
+================================================================================
+
+================================================================================
+=== 索引图像目录 ===
+================================================================================
+开始时间: 2026-01-01 16:58:33
+目标目录: data/images
+================================================================================
+加载图像嵌入模型: openai/clip-vit-large-patch14 (设备: cuda)
+图像嵌入模型加载完成
+
+📊 索引前状态:
+   数据库中已有图像数量: 594
+   已存在的图像文件:
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00357.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00480.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00557.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00614.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00715.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00724.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00726.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00949.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00979.png
+     - /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/01037.png
+     ... 还有 584 个文件
+
+📁 目录扫描结果:
+   扫描目录: data/images
+   找到图像文件: 297 个
+
+   文件列表:
+       1. [✓] data/images/35049.jpg
+       2. [✓] data/images/04451.png
+       3. [✓] data/images/46904.png
+       4. [✓] data/images/46939.png
+       5. [✓] data/images/49251.png
+       6. [✓] data/images/103029.jpg
+       7. [✓] data/images/388067.jpg
+       8. [✓] data/images/01081.png
+       9. [✓] data/images/07845.png
+      10. [✓] data/images/33044.jpg
+      11. [✓] data/images/335094.jpg
+      12. [✓] data/images/48924.png
+      13. [✓] data/images/189096.jpg
+      14. [✓] data/images/28700.png
+      15. [✓] data/images/112056.jpg
+      16. [✓] data/images/00726.png
+      17. [✓] data/images/388018.jpg
+      18. [✓] data/images/70090.jpg
+      19. [✓] data/images/31359.png
+      20. [✓] data/images/246009.jpg
+      21. [✓] data/images/225022.jpg
+      22. [✓] data/images/103006.jpg
+      23. [✓] data/images/46909.png
+      24. [✓] data/images/49024.jpg
+      25. [✓] data/images/159002.jpg
+      26. [✓] data/images/3063.jpg
+      27. [✓] data/images/14092.jpg
+      28. [✓] data/images/33306.png
+      29. [✓] data/images/00480.png
+      30. [✓] data/images/24155.png
+      31. [✓] data/images/32470.png
+      32. [✓] data/images/16068.jpg
+      33. [✓] data/images/97010.jpg
+      34. [✓] data/images/20145.png
+      35. [✓] data/images/258089.jpg
+      36. [✓] data/images/35028.jpg
+      37. [✓] data/images/46557.png
+      38. [✓] data/images/10421.png
+      39. [✓] data/images/49227.png
+      40. [✓] data/images/161045.jpg
+      41. [✓] data/images/108036.jpg
+      42. [✓] data/images/106005.jpg
+      43. [✓] data/images/41287.png
+      44. [✓] data/images/14085.jpg
+      45. [✓] data/images/107045.jpg
+      46. [✓] data/images/00614.png
+      47. [✓] data/images/100039.jpg
+      48. [✓] data/images/69007.jpg
+      49. [✓] data/images/46822.png
+      50. [✓] data/images/207038.jpg
+      51. [✓] data/images/49014.png
+      52. [✓] data/images/296058.jpg
+      53. [✓] data/images/187099.jpg
+      54. [✓] data/images/41085.jpg
+      55. [✓] data/images/78098.jpg
+      56. [✓] data/images/103078.jpg
+      57. [✓] data/images/01040.png
+      58. [✓] data/images/335088.jpg
+      59. [✓] data/images/188025.jpg
+      60. [✓] data/images/101084.jpg
+      61. [✓] data/images/156054.jpg
+      62. [✓] data/images/46448.png
+      63. [✓] data/images/134049.jpg
+      64. [✓] data/images/108004.jpg
+      65. [✓] data/images/17067.jpg
+      66. [✓] data/images/107014.jpg
+      67. [✓] data/images/196088.jpg
+      68. [✓] data/images/20382.png
+      69. [✓] data/images/120093.jpg
+      70. [✓] data/images/147077.jpg
+      71. [✓] data/images/106047.jpg
+      72. [✓] data/images/87015.jpg
+      73. [✓] data/images/368037.jpg
+      74. [✓] data/images/101027.jpg
+      75. [✓] data/images/146074.jpg
+      76. [✓] data/images/32986.png
+      77. [✓] data/images/43033.jpg
+      78. [✓] data/images/04089.png
+      79. [✓] data/images/226033.jpg
+      80. [✓] data/images/23050.jpg
+      81. [✓] data/images/207049.jpg
+      82. [✓] data/images/49263.png
+      83. [✓] data/images/118015.jpg
+      84. [✓] data/images/196040.jpg
+      85. [✓] data/images/253016.jpg
+      86. [✓] data/images/00949.png
+      87. [✓] data/images/32302.png
+      88. [✓] data/images/209021.jpg
+      89. [✓] data/images/145059.jpg
+      90. [✓] data/images/232076.jpg
+      91. [✓] data/images/02223.png
+      92. [✓] data/images/46598.png
+      93. [✓] data/images/8068.jpg
+      94. [✓] data/images/00557.png
+      95. [✓] data/images/250087.jpg
+      96. [✓] data/images/04058.png
+      97. [✓] data/images/21899.png
+      98. [✓] data/images/46604.png
+      99. [✓] data/images/247012.jpg
+     100. [✓] data/images/285022.jpg
+     101. [✓] data/images/32491.png
+     102. [✓] data/images/14602.png
+     103. [✓] data/images/30824.png
+     104. [✓] data/images/32957.png
+     105. [✓] data/images/208078.jpg
+     106. [✓] data/images/31823.png
+     107. [✓] data/images/344010.jpg
+     108. [✓] data/images/157032.jpg
+     109. [✓] data/images/230063.jpg
+     110. [✓] data/images/49272.png
+     111. [✓] data/images/226060.jpg
+     112. [✓] data/images/41299.png
+     113. [✓] data/images/5096.jpg
+     114. [✓] data/images/120003.jpg
+     115. [✓] data/images/117025.jpg
+     116. [✓] data/images/71099.jpg
+     117. [✓] data/images/104055.jpg
+     118. [✓] data/images/105027.jpg
+     119. [✓] data/images/47361.png
+     120. [✓] data/images/128035.jpg
+     121. [✓] data/images/35614.png
+     122. [✓] data/images/21859.png
+     123. [✓] data/images/47314.png
+     124. [✓] data/images/46551.png
+     125. [✓] data/images/159022.jpg
+     126. [✓] data/images/108069.jpg
+     127. [✓] data/images/238025.jpg
+     128. [✓] data/images/32198.png
+     129. [✓] data/images/79073.jpg
+     130. [✓] data/images/118031.jpg
+     131. [✓] data/images/32180.png
+     132. [✓] data/images/46903.png
+     133. [✓] data/images/346016.jpg
+     134. [✓] data/images/71076.jpg
+     135. [✓] data/images/69000.jpg
+     136. [✓] data/images/41006.jpg
+     137. [✓] data/images/15062.jpg
+     138. [✓] data/images/47354.png
+     139. [✓] data/images/48025.jpg
+     140. [✓] data/images/267036.jpg
+     141. [✓] data/images/281017.jpg
+     142. [✓] data/images/109055.jpg
+     143. [✓] data/images/268048.jpg
+     144. [✓] data/images/21862.png
+     145. [✓] data/images/141012.jpg
+     146. [✓] data/images/198087.jpg
+     147. [✓] data/images/49243.png
+     148. [✓] data/images/51084.jpg
+     149. [✓] data/images/388006.jpg
+     150. [✓] data/images/46508.png
+     151. [✓] data/images/21865.png
+     152. [✓] data/images/223004.jpg
+     153. [✓] data/images/176051.jpg
+     154. [✓] data/images/100099.jpg
+     155. [✓] data/images/70011.jpg
+     156. [✓] data/images/47479.png
+     157. [✓] data/images/175083.jpg
+     158. [✓] data/images/249021.jpg
+     159. [✓] data/images/32467.png
+     160. [✓] data/images/43051.jpg
+     161. [✓] data/images/65084.jpg
+     162. [✓] data/images/164046.jpg
+     163. [✓] data/images/20381.png
+     164. [✓] data/images/289011.jpg
+     165. [✓] data/images/157087.jpg
+     166. [✓] data/images/92014.jpg
+     167. [✓] data/images/46674.png
+     168. [✓] data/images/277053.jpg
+     169. [✓] data/images/185092.jpg
+     170. [✓] data/images/47363.png
+     171. [✓] data/images/130014.jpg
+     172. [✓] data/images/20392.png
+     173. [✓] data/images/81095.jpg
+     174. [✓] data/images/296028.jpg
+     175. [✓] data/images/326025.jpg
+     176. [✓] data/images/189013.jpg
+     177. [✓] data/images/64061.jpg
+     178. [✓] data/images/326085.jpg
+     179. [✓] data/images/384089.jpg
+     180. [✓] data/images/179084.jpg
+     181. [✓] data/images/223060.jpg
+     182. [✓] data/images/104010.jpg
+     183. [✓] data/images/365072.jpg
+     184. [✓] data/images/118072.jpg
+     185. [✓] data/images/306051.jpg
+     186. [✓] data/images/16004.jpg
+     187. [✓] data/images/302022.jpg
+     188. [✓] data/images/201080.jpg
+     189. [✓] data/images/10392.png
+     190. [✓] data/images/36046.jpg
+     191. [✓] data/images/46379.png
+     192. [✓] data/images/123057.jpg
+     193. [✓] data/images/48017.jpg
+     194. [✓] data/images/07004.png
+     195. [✓] data/images/14749.png
+     196. [✓] data/images/6046.jpg
+     197. [✓] data/images/257098.jpg
+     198. [✓] data/images/163004.jpg
+     199. [✓] data/images/00724.png
+     200. [✓] data/images/41096.jpg
+     201. [✓] data/images/61034.jpg
+     202. [✓] data/images/47404.png
+     203. [✓] data/images/47331.png
+     204. [✓] data/images/107072.jpg
+     205. [✓] data/images/147080.jpg
+     206. [✓] data/images/259060.jpg
+     207. [✓] data/images/46331.png
+     208. [✓] data/images/309040.jpg
+     209. [✓] data/images/235098.jpg
+     210. [✓] data/images/80085.jpg
+     211. [✓] data/images/220003.jpg
+     212. [✓] data/images/41294.png
+     213. [✓] data/images/376086.jpg
+     214. [✓] data/images/140088.jpg
+     215. [✓] data/images/189029.jpg
+     216. [✓] data/images/112090.jpg
+     217. [✓] data/images/46380.png
+     218. [✓] data/images/29030.jpg
+     219. [✓] data/images/168084.jpg
+     220. [✓] data/images/226022.jpg
+     221. [✓] data/images/393035.jpg
+     222. [✓] data/images/00357.png
+     223. [✓] data/images/141048.jpg
+     224. [✓] data/images/2018.jpg
+     225. [✓] data/images/04498.png
+     226. [✓] data/images/81066.jpg
+     227. [✓] data/images/07011.png
+     228. [✓] data/images/49017.png
+     229. [✓] data/images/290035.jpg
+     230. [✓] data/images/30962.png
+     231. [✓] data/images/145079.jpg
+     232. [✓] data/images/01037.png
+     233. [✓] data/images/160067.jpg
+     234. [✓] data/images/33994.png
+     235. [✓] data/images/268074.jpg
+     236. [✓] data/images/196062.jpg
+     237. [✓] data/images/196027.jpg
+     238. [✓] data/images/69022.jpg
+     239. [✓] data/images/32955.png
+     240. [✓] data/images/384022.jpg
+     241. [✓] data/images/20069.jpg
+     242. [✓] data/images/30818.png
+     243. [✓] data/images/250047.jpg
+     244. [✓] data/images/187058.jpg
+     245. [✓] data/images/134067.jpg
+     246. [✓] data/images/32999.png
+     247. [✓] data/images/334025.jpg
+     248. [✓] data/images/226043.jpg
+     249. [✓] data/images/279005.jpg
+     250. [✓] data/images/130066.jpg
+     251. [✓] data/images/183066.jpg
+     252. [✓] data/images/81090.jpg
+     253. [✓] data/images/00979.png
+     254. [✓] data/images/140006.jpg
+     255. [✓] data/images/47480.png
+     256. [✓] data/images/160006.jpg
+     257. [✓] data/images/49289.png
+     258. [✓] data/images/372019.jpg
+     259. [✓] data/images/80090.jpg
+     260. [✓] data/images/247003.jpg
+     261. [✓] data/images/02910.png
+     262. [✓] data/images/77062.jpg
+     263. [✓] data/images/217013.jpg
+     264. [✓] data/images/47408.png
+     265. [✓] data/images/206097.jpg
+     266. [✓] data/images/32450.png
+     267. [✓] data/images/30947.png
+     268. [✓] data/images/46558.png
+     269. [✓] data/images/217090.jpg
+     270. [✓] data/images/41029.jpg
+     271. [✓] data/images/317043.jpg
+     272. [✓] data/images/00715.png
+     273. [✓] data/images/15011.jpg
+     274. [✓] data/images/202000.jpg
+     275. [✓] data/images/189006.jpg
+     276. [✓] data/images/34755.png
+     277. [✓] data/images/28083.jpg
+     278. [✓] data/images/04090.png
+     279. [✓] data/images/04062.png
+     280. [✓] data/images/45000.jpg
+     281. [✓] data/images/42532.png
+     282. [✓] data/images/94095.jpg
+     283. [✓] data/images/163096.jpg
+     284. [✓] data/images/347031.jpg
+     285. [✓] data/images/47303.png
+     286. [✓] data/images/228076.jpg
+     287. [✓] data/images/288024.jpg
+     288. [✓] data/images/181021.jpg
+     289. [✓] data/images/385022.jpg
+     290. [✓] data/images/100007.jpg
+     291. [✓] data/images/206062.jpg
+     292. [✓] data/images/253092.jpg
+     293. [✓] data/images/230098.jpg
+     294. [✓] data/images/102062.jpg
+     295. [✓] data/images/243095.jpg
+     296. [✓] data/images/10081.jpg
+     297. [✓] data/images/306052.jpg
+
+📋 文件分类:
+   新文件（需要索引）: 0 个
+   已存在文件（跳过）: 297 个
+
+🚀 开始索引 0 个新文件...
+================================================================================
+
+================================================================================
+
+📊 索引后状态:
+   数据库中图像总数: 594
+   本次新增: 0 个
+   本次跳过: 297 个
+   本次失败: 0 个
+
+   当前数据库中的图像文件（前20个）:
+       1. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00357.png
+       2. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00480.png
+       3. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00557.png
+       4. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00614.png
+       5. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00715.png
+       6. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00724.png
+       7. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00726.png
+       8. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00949.png
+       9. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/00979.png
+      10. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/01037.png
+      11. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/01040.png
+      12. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/01081.png
+      13. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/02223.png
+      14. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/02910.png
+      15. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04058.png
+      16. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04062.png
+      17. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04089.png
+      18. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04090.png
+      19. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04451.png
+      20. /opt/data/private/gaoj/GaoJing/curriculum/Multimodal_machine_learning/Local_Multimodal_AI_Agent/data/images/04498.png
+     ... 还有 574 个文件
+
+================================================================================
+=== 索引完成 ===
+================================================================================
+📊 统计信息:
+   目录中总文件数: 297 个
+   新文件（已索引）: 0 个
+   已存在文件（跳过）: 297 个
+   失败文件: 0 个
+
+================================================================================
+结束时间: 2026-01-01 16:58:40
+================================================================================

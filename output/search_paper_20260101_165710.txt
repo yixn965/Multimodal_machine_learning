@@ -1,0 +1,68 @@
+日志将保存到: output/search_paper_20260101_165710.txt
+================================================================================
+
+=== 搜索论文 ===
+开始时间: 2026-01-01 16:57:10
+查询: diffusion
+返回前 5 个结果
+
+加载文本嵌入模型: sentence-transformers/all-MiniLM-L6-v2 (设备: cuda)
+文本嵌入模型加载完成
+
+🔍 数据库状态检查:
+   数据库中论文块总数: 13671
+   数据库中的论文文件（前5个）:
+     1. data/pending_papers/GOBO.pdf
+
+📝 生成查询向量:
+   查询文本: "diffusion"
+   查询向量维度: 384
+   查询向量前5个值: [0.050263699144124985, -0.08192779868841171, 0.02811320498585701, 0.01707460731267929, 0.042866624891757965]
+
+🔎 执行向量搜索:
+   搜索参数: top_k=5
+   数据库集合中的论文块数量: 13671
+   执行向量相似度搜索...
+   查询返回的原始结果:
+     IDs数量: 5
+     是否有距离信息: True
+     结果 1: data/pending_papers/MAR.pdf, 距离: 0.7798534035682678
+     结果 2: data/pending_papers/Animatediff.pdf, 距离: 0.79995197057724
+     结果 3: data/pending_papers/LDM.pdf, 距离: 0.8004199266433716
+   搜索结果数量: 5
+   找到 5 个相关论文块
+搜索结果:
+
+1. 文件: data/pending_papers/MAR.pdf
+   相似度: 0.2201
+   文本片段: ovedautoregres-
+sivegenerativemodel. InICML,2018.
+[8] ChengChi,SiyuanFeng,YilunDu,ZhenjiaXu,EricCousineau,BenjaminBurchfiel,andShuranSong.
+Diffusionpolicy:Visuomotorpolicylearningviaactiondiffusion. I...
+
+2. 文件: data/pending_papers/Animatediff.pdf
+   相似度: 0.2000
+   文本片段: detal.,2021)jointfeaturespace. Imagen(Sahariaetal.,2022)incorporates
+alargelanguagemodel(Raffeletal.,2020)andacascadearchitecturetoachievephotorealisticre-
+sults. Latent Diffusion Model (Rombach et al...
+
+3. 文件: data/pending_papers/LDM.pdf
+   相似度: 0.1996
+   文本片段: onmodelsbeat Fleet,MohammadNorouzi,andTimSalimans. Cascaded
+gansonimagesynthesis. CoRR,abs/2105.05233,2021. 1, diffusionmodelsforhighfidelityimagegeneration. CoRR,
+2,3,4,6,7,8,18,22,25,26,28 abs/2106....
+
+4. 文件: data/pending_papers/Autoregressive Models in Vision.pdf
+   相似度: 0.1948
+   文本片段: us tokens. arXiv preprint arXiv:2410.13863, 2024.
+ZhengcongFei,MingyuanFan,ChangqianYu,DebangLi,andJunshiHuang. Diffusion-rwkv: Scaling
+rwkv-like architectures for diffusion models. arXiv preprint arX...
+
+5. 文件: data/pending_papers/PTQ4DM.pdf
+   相似度: 0.1862
+   文本片段: ence,whichisquitedifferentfrompreviousZSQmethods.
+mary,allthoseDMaccelerationmethodscanbecategorized
+intofindingeffectivesamplingtrajectories. 3.PTQonDiffusionModels
+However,weshowinthispaperthat,inad...
+
+结束时间: 2026-01-01 16:57:18
